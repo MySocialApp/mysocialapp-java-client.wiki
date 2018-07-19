@@ -1,5 +1,3 @@
-# Available Features
-
 - [Account](#account)
     - [Sign Up](#sign-up)
     - [Sign In](#sign-in)
